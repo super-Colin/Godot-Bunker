@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://dvuwqwealv4y8"]
+
+[ext_resource type="Texture2D" uid="uid://dml6f2hoh1ue1" path="res://icon.svg" id="1_hss4t"]
+
+[node name="EventPanel" type="PanelContainer" unique_id=1106995550]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=337372]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=1257603007]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/HBoxContainer" unique_id=438373896]
+visible = false
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("1_hss4t")
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/HBoxContainer" unique_id=1848457264]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=945252859]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Here's a bunch of text and more text and more text and more text and more text and more text and more text and more text and more text and more text and more text and more text and more text and more text and more text"
+autowrap_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer" unique_id=1047365998]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="HBoxContainer2" type="VBoxContainer" parent="VBoxContainer" unique_id=783351575]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="Button" type="Button" parent="VBoxContainer/HBoxContainer2" unique_id=1938358268]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Choice 1"
+
+[node name="Button2" type="Button" parent="VBoxContainer/HBoxContainer2" unique_id=141782589]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Choice 2"
+
+[node name="Button3" type="Button" parent="VBoxContainer/HBoxContainer2" unique_id=1463749493]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Choice 3"

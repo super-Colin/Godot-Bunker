@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://d4k4ir1ej1r2e"]
+
+[ext_resource type="PackedScene" uid="uid://44s5liqhi75x" path="res://bunker.tscn" id="1_pq8q7"]
+
+[node name="Root" type="Control" unique_id=1090814739]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Bunker" parent="." unique_id=701009897 instance=ExtResource("1_pq8q7")]
+layout_mode = 1
